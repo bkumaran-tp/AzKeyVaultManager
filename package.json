@@ -1,0 +1,12 @@
+{
+  "name": "azkeyvaultmanager-web",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "build:css": "tailwindcss -i src/styles.css -o static/tailwind.css --minify",
+    "watch:css": "tailwindcss -i src/styles.css -o static/tailwind.css --watch"
+  },
+  "devDependencies": {
+    "tailwindcss": "^3.4.0"
+  }
+}
