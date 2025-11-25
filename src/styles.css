@@ -1,0 +1,6 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* small local overrides */
+.value { @apply font-mono break-words; }
